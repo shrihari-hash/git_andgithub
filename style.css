@@ -1,0 +1,38 @@
+h1 {
+    text-align: center;
+}
+#one {
+    text-align: center;
+}
+
+.one img {
+    display: block;          /* required for margin auto */
+    margin: 0 auto;          /* centers horizontally */
+    width: 500px;            /* set width */
+    height: 500px;           /* set height */
+    object-fit: contain;     /* keeps image from stretching */
+}
+
+#two {
+    text-align: center;
+}
+
+.two img {
+    display: block;          /* required for margin auto */
+    margin: 0 auto;          /* centers horizontally */
+    width: 500px;            /* set width */
+    height: 500px;           /* set height */
+    object-fit: contain;     /* keeps image from stretching */
+}
+
+.three{
+        text-align: center;
+}
+
+.four img {
+    display: block;          /* required for margin auto */
+    margin: 0 auto;          /* centers horizontally */
+    width: 800px;            /* set width */
+    height: 800px;           /* set height */
+    object-fit: contain;     /* keeps image from stretching */
+}
